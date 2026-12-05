@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "717438655657",
+    "project_id": "absensi-app-2a416",
+    "storage_bucket": "absensi-app-2a416.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:717438655657:android:d7c0af690fa87f89d39db8",
+        "android_client_info": {
+          "package_name": "com.example.absensi_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRsAXoj6A8H5jTBdNr247rij3dZCeQvf8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
